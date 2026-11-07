@@ -795,18 +795,18 @@ if __name__ == "__main__":
 
     info = read_pptx(output_file)
 
-    current_date = "25/10/2026"
+    current_date = "08/11/2026"
     daidao_text = [
-    "信望爱基督之家同工开始上街分发福音单张的事工，每周二，五下午15：30-17：30希望有时间的弟兄姐妹一起参与，每个世人都有听到福音的权利，每个基督的门徒都有传福音的责任和义务。\n",
-    "为本月23-25号，爱心之家将在基督国度爱心教会举办第一次的使命差遣宣教大会来祷告，愿神赐下恩典和怜悯，与参与的弟兄姐妹同在，愿圣灵的火充满整个会场，愿圣灵的恩膏充满每个讲员，愿神的爱，宣教的使命来换醒每一个弟兄姐妹，荣耀归主！\n",
-    "为国莲姐妹在信望爱基督之家作实习传道来代祷，愿神赐给她智慧和聪明，按正意分解神的道，作无愧的工人，得蒙神喜悦。\n",
-    "为9月份第一周受洗的弟兄姊妹（卜祥峰，张娟娟、王铠，孙浩然,徐彦彬）来祷告，求神坚固信心，每一天都经历神的恩典。\n",
-    "为下周受洗的五位弟兄姐妹（丁建波，胡小芳，李立伟，张宇，刘克辉）祷告，求神坚固他们的信心，保守在神的爱中。\n",
-    "为教会的慕道友（王子健，白建亮，丁辉，张洪伟，杨满荣）祷告，求神的灵来感动他们，好让他们得着上好的福份。\n",
-    "为教会软弱的肢体来代求，求神的爱再次浇灌他们，使他们重新恢复与神的关系，荣耀归主！\n",
-    "为Arron,Maria,Anna,这三个孩子疑难杂症来祷告，在人不能，在神凡事都能！甚愿神的权柄，医治的大能临到徐霞姐妹，藉着她的手来医治他们的身体，使三个孩子完全得以康复，荣耀归主！为陈忠勇弟兄的身体，求神来医治，使他康复,荣耀归主！\n",
-    "为兴隆弟兄回国与家人团聚，求神与他同在，赐下恩典，让他的父母也能认识独一真神，荣耀归主！\n",
-    "为教会在申请或延期居留的（张宇、卜祥峰弟兄，国莲姐妹）祷告，若神许可，在这件事上见证神的荣耀！\n",
+    "信望爱基督之家同工在93区上街分发福音单张的事工，每周二，五下午15：30-17：30希望有时间的弟兄姐妹一起参与，每个世人都有听到福音的权利，每个基督的门徒都有传福音的责任和义务。\n",
+    "为爱心之家的同工，小露牧师，valentine在21-29号去埃及祷告，愿神与她们同在,保守她们出入平安，让她们看到是神要让她们看到的，听到的是神让她们听到的。\n",
+    "为国莲姐妹在信望爱基督之家作实习传道来代祷，愿神与她同在，赐给她智慧和聪明，按正意分解神的道，作无愧的工人，得蒙神喜悦。\n",
+    "为Céline 在土耳其的两个弟弟祷告 ,求主亲自带领他们 ,为他们开路 ,更愿他们能归主名下。\n",
+    "为Murat 弟兄的爸爸Alain 祷告 ，求主的恩典医治的大能临到他 ，赐他平安。\n",
+    "为上周受洗的四位弟兄姐妹（丁建波，胡小芳，张宇，刘克辉）祷告，求神带领他们，让他们看到神的作为。\n",
+    "为教会的慕道友（王子健，白建亮，丁辉，张洪伟，杨满荣,张雷，周海媚全家）祷告，求神的灵来感动他们，好让他们得着上好的福份。\n",
+    "为教会软弱的肢体来代求，求神的爱再次浇灌他们，使他们重新恢复与神的关系，为陈忠勇弟兄祷告，求神医治他的身体，使他完全康复，并为他预备适合的工作，让他安心生活在法国，荣耀归主！\n",
+    "为Arron,Maria,Anna,这三个孩子疑难杂症来祷告，在人不能，在神凡事都能！甚愿神的权柄，医治的大能临到徐霞姐妹，藉着她的手来医治他们的身体，使三个孩子完全得以康复，荣耀归主！\n",
+    "为教会在申请或延期居留的（张宇、沈全民，卜祥峰弟兄，国莲姐妹）祷告，若神许可，在这件事上见证神的荣耀！\n",
     "为在约旦服事的中国宣教士和他们的家庭来祷告，求神赐给他们荣耀的丰富，使他们凡事富足。\n",
     "为教会的法语老师和同学们来祷告，通过学习法语课,愿意委身，并且来认识神。荣耀主的名！\n",
     ]
@@ -830,10 +830,10 @@ if __name__ == "__main__":
     # 领会
     page_to_modify = 2
 
-    name_linhui="徐霞姐妹"
-    titre = "诗篇"
-    index = "143:8"
-    xuanzhao_text = "求你使我清晨得听你慈爱之言，因我倚靠你；求你使我知道当行的路，因我的心仰望你。"
+    name_linhui="周国莲宣教士"
+    titre = "路加福音"
+    index = "2:52"
+    xuanzhao_text = "耶稣的智慧和身量（或译：年纪），并神和人喜爱他的心，都一齐增长。"
     xuanzhao = (name_linhui, titre, index, xuanzhao_text)
 
     #show_structure_one_page(output_file, page_to_modify)
@@ -844,16 +844,16 @@ if __name__ == "__main__":
     jinbao_text = "徐霞姐妹 金微秋姐妹"
     shiban_title = "炼我俞精"
     shiban_text = "徐霞姐妹, 巩象学弟兄"
-    #output_file = set_jinbai_shiban(output_file, jinbao_text, shiban_title, shiban_text, if_shiban=False)
+    output_file = set_jinbai_shiban(output_file, jinbao_text, shiban_title, shiban_text, if_shiban=False)
 
     # musics 
     #output_file = add_music(output_file, repository_music, if_shiban=False, page_huiyin=13, add_hui_ying=True)  # 假设音乐幻灯片是第13页
 
 
     # 主日证道
-    name_zhengdao = "周国莲宣教士"
-    titre = "好机会，别错过"
-    index = "\n马太福音22：1-14"
+    name_zhengdao = "吉娜姐妹"
+    titre = "义人的身量"
+    index = "\n马太福音1：1-6 18-25"
     page_zhuri = 9
     #show_structure_one_page(output_file, page_zhuri)
     #output_file = zhirizhengdao(output_file, name_zhengdao, name_linhui, titre, index, page_to_modify=page_zhuri)
@@ -945,23 +945,23 @@ if __name__ == "__main__":
     #swap_slides(output_file, output_file, 19, 20)  # 将第一页财务页移动到第19页
     #delete_slides(output_file, output_file, [16,16,16])  # 删除原来的第19页财务页
     #duplicate_slide(output_file, output_file, 16)  # 复制第一页财务页作为模板
-    page_to_modify = 20
-    month = 9
+    page_to_modify = 14
+    month = 10
     #show_structure_one_page(output_file, page_to_modify)
     #duplicate_slide(output_file, output_file, page_to_modify - 1)
     replacements = {
             0: {0: {0: f"信望爱{month}月份财务\n", 1: "", 2: "", 3: "", 4: "", 5: "", 6: "", 7: ""}},
             1: {
-                0: {0: "", 1: f"{month - 1}月份奉献余额5195.24欧元"},
-                1: {0: "", 1: f"{month}月份奉献收入1000欧元"},
+                0: {0: "", 1: f"{month - 1}月份奉献余额5058.26欧元"},
+                1: {0: "", 1: f"{month}月份奉献收入1180欧元"},
                 2: {0: f"{month}月份支出", 1: ""},
-                3: {0: "", 1: " * 爱宴支出：279.66欧元"},
+                3: {0: "", 1: " * 爱宴支出：172.15欧元"},
                 4: {0: "", 1: " * 水笼头更换：42.32欧元"},
-                5: {0: "", 1: " * 银行卡支付：协会费用: 15欧元"},
+                5: {0: "", 1: " * 印福音单张：190欧元"},
                 6: {0: "", 1: " * 支持国莲姐妹奉禄：600欧元"},
                 7: {0: "", 1: " * 学习法语课的费用：100欧元"},
-                8: {0: "", 1: " * 扶持帮助支体费用：100欧元"},
-                9: {0: "", 1: f"{month}月份结余5058.26欧元"},
+                8: {0: "", 1: " * 扶持帮助肢体支出：100欧元"},
+                9: {0: "", 1: f"{month}月份结余4956.11欧元"},
                 10: {0: "", 1: ""},
                 11: {0: "", 1: ""},
                 12: {0: "", 1: ""},
@@ -980,16 +980,16 @@ if __name__ == "__main__":
     #delete_slides(output_file, output_file, [11])
     #duplicate_slide(output_file, output_file, 10)  # 复制第一页经文页作为模板
     page_to_modify = 10
-    title = "历代志上" 
-    chapter = 4
+    title = "马太福音" 
+    chapter = 1
     index_text = get_bibles.indexes[title]
 
     #show_structure_one_page(output_file, page_to_modify)
 
 
     texts = [
-           [title, chapter, 9, 10, get_bibles.get_bible_verses(get_bibles.indexes[title], chapter, 9, 10)],
-           [title, chapter, 14, 26, get_bibles.get_bible_verses(get_bibles.indexes[title], chapter, 14, 26  )],
+           [title, chapter, 1, 6, get_bibles.get_bible_verses(get_bibles.indexes[title], chapter, 1, 6)],
+           [title, chapter, 18, 25, get_bibles.get_bible_verses(get_bibles.indexes[title], chapter, 18, 25  )],
 
     ]
 
@@ -1029,4 +1029,4 @@ if __name__ == "__main__":
         page_to_modify += 1 
         
          
-    delete_slides(output_file, output_file, [11])  # 删除多余的经文页，保留第一页经文页
+    #delete_slides(output_file, output_file, [12])  # 删除多余的经文页，保留第一页经文页
