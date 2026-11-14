@@ -795,16 +795,16 @@ if __name__ == "__main__":
 
     info = read_pptx(output_file)
 
-    current_date = "08/11/2026"
+    current_date = "15/11/2026"
     daidao_text = [
-    "信望爱基督之家同工在93区上街分发福音单张的事工，每周二，五下午15：30-17：30希望有时间的弟兄姐妹一起参与，每个世人都有听到福音的权利，每个基督的门徒都有传福音的责任和义务。\n",
-    "为爱心之家的同工，小露牧师，valentine在21-29号去埃及祷告，愿神与她们同在,保守她们出入平安，让她们看到是神要让她们看到的，听到的是神让她们听到的。\n",
-    "为国莲姐妹在信望爱基督之家作实习传道来代祷，愿神与她同在，赐给她智慧和聪明，按正意分解神的道，作无愧的工人，得蒙神喜悦。\n",
+"信望爱基督之家同工在93区上街分发福音单张的事工，每周二，五下午15：30-17：30希望有时间的弟兄姐妹一起参与，每个世人都有听到福音的权利，每个基督的门徒都有传福音的责任和义务。\n",
+"为爱心之家的同工，小露牧师，valentine在21-29号去埃及祷告，愿神与她们同在,保守她们出入平安，让她们看到是神要让她们看到的，听到的是神让她们听到的。\n",
+    "为信望爱主日的讲台信息来祷告，愿神的灵来充满，来洁净每个的讲员，他们口里所说的每句话都来自于神，是帮助弟兄姐妹的属灵生命的成长。\n",
     "为Céline 在土耳其的两个弟弟祷告 ,求主亲自带领他们 ,为他们开路 ,更愿他们能归主名下。\n",
-    "为Murat 弟兄的爸爸Alain 祷告 ，求主的恩典医治的大能临到他 ，赐他平安。\n",
-    "为上周受洗的四位弟兄姐妹（丁建波，胡小芳，张宇，刘克辉）祷告，求神带领他们，让他们看到神的作为。\n",
-    "为教会的慕道友（王子健，白建亮，丁辉，张洪伟，杨满荣,张雷，周海媚全家）祷告，求神的灵来感动他们，好让他们得着上好的福份。\n",
-    "为教会软弱的肢体来代求，求神的爱再次浇灌他们，使他们重新恢复与神的关系，为陈忠勇弟兄祷告，求神医治他的身体，使他完全康复，并为他预备适合的工作，让他安心生活在法国，荣耀归主！\n",
+    "为Murat 弟兄的爸爸Alain 祷告 ，求主的恩典医治的大能临到他 ，赐他平安！\n",
+    "为新受洗的四位弟兄姐妹（丁建波，胡小芳，张宇，刘克辉）祷告，求神带领他们，坚固他们的信心，让他们看到神的作为。\n",
+    "为教会的慕道友（王子健，白建亮，金辉，张洪伟，杨满荣,张雷，周海媚全家,熊勇）祷告，求神的灵来感动他们，好让他们得着上好的福份。\n",
+    "为教会软弱的肢体来代求，求神的爱再次浇灌他们，使他们重新恢复与神的关系，为陈忠勇弟兄祷告，求神医治他的身体，并为他预备适合的工作，让他安心生活在法国，荣耀归主！\n",
     "为Arron,Maria,Anna,这三个孩子疑难杂症来祷告，在人不能，在神凡事都能！甚愿神的权柄，医治的大能临到徐霞姐妹，藉着她的手来医治他们的身体，使三个孩子完全得以康复，荣耀归主！\n",
     "为教会在申请或延期居留的（张宇、沈全民，卜祥峰弟兄，国莲姐妹）祷告，若神许可，在这件事上见证神的荣耀！\n",
     "为在约旦服事的中国宣教士和他们的家庭来祷告，求神赐给他们荣耀的丰富，使他们凡事富足。\n",
@@ -813,7 +813,7 @@ if __name__ == "__main__":
 
 
     # 1 时间 + 接待
-    #output_file = set_new_time(output_file, "卜祥峰弟兄, 张娟娟姐妹", current_date, page_to_modify=1)
+    output_file = set_new_time(output_file, "卜祥峰弟兄, 丁健波弟兄", current_date, page_to_modify=1)
     #show_structure_one_page(output_file, 1)
 
     '''
@@ -824,16 +824,16 @@ if __name__ == "__main__":
 
     
     # 代祷事项
-    #output_file = set_daidao(15, output_file, daidao_text)
+    #output_file = set_daidao(14, output_file, daidao_text)
 
     
     # 领会
     page_to_modify = 2
 
     name_linhui="周国莲宣教士"
-    titre = "路加福音"
-    index = "2:52"
-    xuanzhao_text = "耶稣的智慧和身量（或译：年纪），并神和人喜爱他的心，都一齐增长。"
+    titre = "诗篇"
+    index = "16:8"
+    xuanzhao_text = "我将耶和华常摆在我面前，因他在我右边，我便不至摇动。"
     xuanzhao = (name_linhui, titre, index, xuanzhao_text)
 
     #show_structure_one_page(output_file, page_to_modify)
@@ -841,23 +841,24 @@ if __name__ == "__main__":
     #output_file = set_xuanzhao(output_file, xuanzhao[0], xuanzhao[1], xuanzhao[2], xuanzhao[3], page_to_modify=2)
 
     # 敬拜
-    jinbao_text = "徐霞姐妹 金微秋姐妹"
+    jinbao_text = "徐霞姐妹 金蒙秋姐妹"
     shiban_title = "炼我俞精"
     shiban_text = "徐霞姐妹, 巩象学弟兄"
-    output_file = set_jinbai_shiban(output_file, jinbao_text, shiban_title, shiban_text, if_shiban=False)
+    #output_file = set_jinbai_shiban(output_file, jinbao_text, shiban_title, shiban_text, if_shiban=False)
 
     # musics 
-    #output_file = add_music(output_file, repository_music, if_shiban=False, page_huiyin=13, add_hui_ying=True)  # 假设音乐幻灯片是第13页
+    #output_file = add_music(output_file, repository_music, if_shiban=False, page_huiyin=13, add_hui_ying=False)  # 假设音乐幻灯片是第13页
 
 
     # 主日证道
-    name_zhengdao = "吉娜姐妹"
-    titre = "义人的身量"
-    index = "\n马太福音1：1-6 18-25"
+    name_zhengdao = "吴兴隆弟兄"
+    titre = "吴兴隆弟兄"
+    index = ""
     page_zhuri = 9
     #show_structure_one_page(output_file, page_zhuri)
     #output_file = zhirizhengdao(output_file, name_zhengdao, name_linhui, titre, index, page_to_modify=page_zhuri)
 
+    #delete_slides(output_file, output_file, [10])  # 删除原有的主日证道页
 
     # 圣餐
     #delete_slides(output_file, output_file, [10])  # 删除原有的圣餐页
